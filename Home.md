@@ -1,4 +1,4 @@
-<html>
+`<html>
 <bod>
  <!-- Histats.com  (div with counter) --><div id="histats_counter"></div>
 <!-- Histats.com  START  (aync)-->
@@ -15,4 +15,4 @@ hs.src = ('//s10.histats.com/js15_as.js');
 <noscript><a href="/" target="_blank"><img  src="//sstatic1.histats.com/0.gif?4620971&101" alt="" border="0"></a></noscript>
 <!-- Histats.com  END  -->
 </bod>
-</html>
+</html>`
